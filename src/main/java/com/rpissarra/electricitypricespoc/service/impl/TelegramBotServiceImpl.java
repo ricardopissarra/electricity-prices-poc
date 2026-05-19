@@ -48,7 +48,6 @@ public class TelegramBotServiceImpl implements TelegramBotService {
                 "HTML"
         );
         log.info("Sending price report to Telegram");
-        log.info(formatPriceChart(hourlyPrices, longestOptional));
         telegramApiClient.sendMessage(request);
     }
 
@@ -59,7 +58,6 @@ public class TelegramBotServiceImpl implements TelegramBotService {
                 "There was an error while checking the prices, I'll be back tomorrow\\.",
                 "MarkdownV2"
         );
-
         telegramApiClient.sendMessage(request);
     }
 
